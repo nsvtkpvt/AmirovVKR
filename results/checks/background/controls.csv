@@ -1,0 +1,10 @@
+run,source,pairs,missing,control_changed,black_changed
+brand_inception,3544,3453,91,0,0
+brand_resnet50,3544,3453,91,0,0
+brand_yolo11s,3544,3453,91,0,0
+color_inception,3544,3453,91,0,0
+color_resnet50,3544,3453,91,0,0
+color_yolo11s,3544,3453,91,0,0
+vcor_inception,1553,1369,184,0,0
+vcor_resnet50,1553,1369,184,0,0
+vcor_yolo11s,1553,1369,184,0,0

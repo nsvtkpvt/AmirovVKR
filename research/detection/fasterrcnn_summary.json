@@ -1,0 +1,11 @@
+{
+    "model": "fasterrcnn",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti",
+    "images": 5000,
+    "confidence": 0.001,
+    "warmup": 10,
+    "mean_time_ms": 69.45365349999483,
+    "fps": 14.398090663438957,
+    "peak_allocated_mib": 672.37255859375,
+    "total_time_seconds": 359.6325826000011
+}

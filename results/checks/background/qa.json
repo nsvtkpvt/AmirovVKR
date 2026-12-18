@@ -1,0 +1,51 @@
+{
+  "compared": 148950,
+  "metrics": 54,
+  "one_or_more": 24825,
+  "original": 25923,
+  "n_vw_errors": 1537,
+  "number_restored": {
+    "blur": 1338,
+    "white": 1235,
+    "gray": 965,
+    "crop": 995
+  },
+  "macro_max": {
+    "brand_inception": [
+      0.709001122052548,
+      "source"
+    ],
+    "brand_resnet50": [
+      0.5890866025517189,
+      "source"
+    ],
+    "brand_yolo11s": [
+      0.4839822514365778,
+      "source"
+    ],
+    "color_inception": [
+      0.5500403999227317,
+      "blur"
+    ],
+    "color_resnet50": [
+      0.5717740143001808,
+      "source"
+    ],
+    "color_yolo11s": [
+      0.4874253008971452,
+      "source"
+    ],
+    "vcor_inception": [
+      0.8429958656287636,
+      "source"
+    ],
+    "vcor_resnet50": [
+      0.8380150156335755,
+      "source"
+    ],
+    "vcor_yolo11s": [
+      0.819873130019348,
+      "source"
+    ]
+  }
+}

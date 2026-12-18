@@ -1,0 +1,9 @@
+﻿path,pair,color,model,brand,car_id,view_id,url,color_group,conflict
+MAD-Cars/140834_92.jpg,1,000000,granta,vaz,140834,92,https://storage.yandexcloud.net/yandex-research/mad/140834/92.jpg,black,False
+MAD-Cars/5412_92.jpg,1,000000,granta,vaz,5412,92,https://storage.yandexcloud.net/yandex-research/mad/5412/92.jpg,black,False
+MAD-Cars/164206_64.jpg,2,9c9999,granta,vaz,164206,64,https://storage.yandexcloud.net/yandex-research/mad/164206/64.jpg,gray,True
+MAD-Cars/162533_64.jpg,2,ffffff,solaris,hyundai,162533,64,https://storage.yandexcloud.net/yandex-research/mad/162533/64.jpg,white,True
+MAD-Cars/74032_80.jpg,3,ff0000,granta,vaz,74032,80,https://storage.yandexcloud.net/yandex-research/mad/74032/80.jpg,red,False
+MAD-Cars/23929_80.jpg,3,ff0000,granta,vaz,23929,80,https://storage.yandexcloud.net/yandex-research/mad/23929/80.jpg,red,False
+MAD-Cars/203262_86.jpg,4,000000,granta,vaz,203262,86,https://storage.yandexcloud.net/yandex-research/mad/203262/86.jpg,black,False
+MAD-Cars/52098_86.jpg,4,000000,granta,vaz,52098,86,https://storage.yandexcloud.net/yandex-research/mad/52098/86.jpg,black,False

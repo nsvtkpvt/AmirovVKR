@@ -1,0 +1,15 @@
+{
+  "dataset": "cars",
+  "split": "test",
+  "total": 3544,
+  "accepted": 3453,
+  "multiple": 2068,
+  "seconds": 80.47891040000104,
+  "weights": "yolo26l-seg.pt",
+  "confidence": 0.25,
+  "size": 640,
+  "batch": 6,
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "torch": "2.11.0+cu128",
+  "ultralytics": "8.4.217"
+}

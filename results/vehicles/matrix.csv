@@ -1,0 +1,13 @@
+﻿model,truth,car,motorcycle,bus,truck,other
+ResNet-50,car,263,5,11,304,1335
+ResNet-50,motorcycle,9,160,0,1,197
+ResNet-50,bus,2,2,91,46,142
+ResNet-50,truck,27,0,6,194,187
+Inception-v3,car,304,8,21,281,1304
+Inception-v3,motorcycle,3,155,0,2,207
+Inception-v3,bus,5,1,112,35,130
+Inception-v3,truck,38,0,8,199,169
+YOLO11s-cls,car,158,1,12,224,1523
+YOLO11s-cls,motorcycle,2,109,0,5,251
+YOLO11s-cls,bus,1,1,99,39,143
+YOLO11s-cls,truck,21,0,10,145,238

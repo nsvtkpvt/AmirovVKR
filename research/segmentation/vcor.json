@@ -1,0 +1,15 @@
+{
+  "dataset": "vcor",
+  "split": "test",
+  "total": 1553,
+  "accepted": 1369,
+  "multiple": 391,
+  "seconds": 31.906243000004906,
+  "weights": "yolo26l-seg.pt",
+  "confidence": 0.25,
+  "size": 640,
+  "batch": 6,
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "torch": "2.11.0+cu128",
+  "ultralytics": "8.4.217"
+}

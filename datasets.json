@@ -1,0 +1,19 @@
+{
+  "examples": "examples/110024_65.jpg",
+  "datasets": {
+    "MAD-Cars": {
+      "type": "csv", "path": "data", "index": "data/cars_split.csv",
+      "split": "test", "tasks": ["brand", "color"]
+    },
+    "VCoR": {
+      "type": "csv", "path": "data", "index": "data/vcor_split.csv",
+      "split": "test", "tasks": ["vcor"]
+    },
+    "COCO": {
+      "type": "coco", "path": "data/COCO/val2017",
+      "annotations": "data/COCO/annotations/instances_val2017.json",
+      "initial_id": 508602, "tasks": ["brand", "color", "vcor"],
+      "predictions": {"YOLO26l": "yolo26l", "RT-DETR-l": "rtdetr-l", "Faster R-CNN": "fasterrcnn"}
+    }
+  }
+}

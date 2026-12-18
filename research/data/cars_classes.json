@@ -1,0 +1,36 @@
+{
+  "brand": [
+    "chevrolet",
+    "ford",
+    "gaz",
+    "hyundai",
+    "kia",
+    "mazda",
+    "mitsubishi",
+    "nissan",
+    "opel",
+    "renault",
+    "skoda",
+    "toyota",
+    "uaz",
+    "vaz",
+    "volkswagen"
+  ],
+  "color_group": [
+    "beige",
+    "black",
+    "blue",
+    "brown",
+    "burgundy",
+    "gray",
+    "green",
+    "light_blue",
+    "orange",
+    "pink",
+    "purple",
+    "red",
+    "silver",
+    "white",
+    "yellow"
+  ]
+}

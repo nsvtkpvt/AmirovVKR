@@ -1,0 +1,11 @@
+{
+    "model": "rtdetr-l",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti",
+    "images": 5000,
+    "confidence": 0.001,
+    "warmup": 10,
+    "mean_time_ms": 48.84428055998505,
+    "fps": 20.473226108262818,
+    "peak_allocated_mib": 238.640625,
+    "total_time_seconds": 256.4413181
+}

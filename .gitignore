@@ -179,3 +179,10 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# Данные и веса из GitHub Releases
+/data/
+/models/
+/research/data/mad.csv
+/*.zip
+/.venv/
+__pycache__/

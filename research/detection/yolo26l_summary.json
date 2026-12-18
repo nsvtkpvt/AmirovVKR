@@ -1,0 +1,11 @@
+{
+    "model": "yolo26l",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti",
+    "images": 5000,
+    "confidence": 0.001,
+    "warmup": 10,
+    "mean_time_ms": 29.737000659993647,
+    "fps": 33.628139281220086,
+    "peak_allocated_mib": 221.0751953125,
+    "total_time_seconds": 178.51674920000005
+}

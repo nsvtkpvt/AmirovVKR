@@ -1,0 +1,5 @@
+﻿split,before,excluded,retained
+train,7267,14,7253
+val,1550,3,1547
+test,1556,3,1553
+total,10373,20,10353

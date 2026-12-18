@@ -1,0 +1,22 @@
+{
+  "detectors": {
+    "YOLO26l": {"type": "yolo", "weights": "models/pretrained/yolo26l.pt"},
+    "RT-DETR-l": {"type": "rtdetr", "weights": "models/pretrained/rtdetr-l.pt"},
+    "Faster R-CNN": {"type": "fasterrcnn", "weights": "models/pretrained/fasterrcnn_resnet50_fpn_v2_coco-dd69338a.pth"}
+  },
+  "classifiers": {
+    "Inception-v3": {
+      "type": "inception", "size": 299,
+      "runs": {"brand": "brand_inception", "color": "color_inception", "vcor": "vcor_inception"}
+    },
+    "ResNet-50": {
+      "type": "resnet50", "size": 224,
+      "runs": {"brand": "brand_resnet50", "color": "color_resnet50", "vcor": "vcor_resnet50"}
+    },
+    "YOLO11s-cls": {
+      "type": "yolo", "size": 224, "base": "models/pretrained/yolo11s-cls.pt",
+      "runs": {"brand": "brand_yolo11s", "color": "color_yolo11s", "vcor": "vcor_yolo11s"}
+    }
+  },
+  "segmentation": {"name": "YOLO26l-seg", "weights": "models/pretrained/yolo26l-seg.pt", "size": 640, "car_id": 2}
+}

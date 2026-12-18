@@ -1,0 +1,38 @@
+{
+  "models": {
+    "ResNet-50": "models/pretrained/resnet50-11ad3fa6.pth",
+    "Inception-v3": "models/pretrained/inception_v3_google-0cc3c7bd.pth",
+    "YOLO11s-cls": "models/pretrained/yolo11s-cls.pt"
+  },
+  "groups": {
+    "car": [
+      436,
+      468,
+      511,
+      609,
+      627,
+      656,
+      661,
+      751,
+      817
+    ],
+    "motorcycle": [
+      665,
+      670
+    ],
+    "bus": [
+      654,
+      779,
+      874
+    ],
+    "truck": [
+      555,
+      569,
+      675,
+      717,
+      864,
+      867
+    ]
+  },
+  "results": "results/vehicles"
+}

@@ -1,0 +1,9 @@
+﻿script,status,seconds
+check_coco.py,OK,1.8
+check_mad_cars.py,OK,17.43
+check_vcor.py,OK,1.46
+check_detection.py,OK,16.98
+check_classification.py,OK,1.92
+check_segmentation.py,OK,1.73
+check_imagenet.py,OK,1.87
+check_background.py,OK,2.51

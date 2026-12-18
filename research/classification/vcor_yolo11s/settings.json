@@ -1,0 +1,23 @@
+{
+  "task": "vcor",
+  "model": "yolo11s",
+  "dataset": "vcor",
+  "size": 224,
+  "seed": 42,
+  "batch": 32,
+  "selection": "lowest validation cross entropy",
+  "loss": "mean cross entropy",
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "precision": "fp32",
+  "resize": "RGB square bilinear",
+  "mode": "full fine-tuning",
+  "augmentation": "none",
+  "normalization": "unit",
+  "counts": {
+    "train": 7253,
+    "val": 1547,
+    "test": 1553
+  }
+}
