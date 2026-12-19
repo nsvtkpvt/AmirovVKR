@@ -1,5 +1,5 @@
 @echo off
-setlocal
+setlocal DisableDelayedExpansion
 chcp 65001 >nul
 pushd "%~dp0" || exit /b 1
 set "PYTHONUTF8=1"
@@ -11,19 +11,33 @@ set "CHECK=import sys,struct,tkinter; sys.exit(0 if sys.version_info[:2]==(3,13)
 
 if not exist "requirements.txt" goto incomplete
 if not exist "requirements-checks.txt" goto incomplete
+if not exist "modules\install_data.py" goto incomplete
+if not exist "main.py" goto incomplete
 if exist ".venv" goto verify
-echo [1/4] Создание окружения Python 3.13...
-set "PY=python"
-python -c "%CHECK%" >nul 2>&1 && goto create
-set "PY=py -3.13"
-py -3.13 -c "%CHECK%" >nul 2>&1 && goto create
-if not exist "%LocalAppData%\Programs\Python\Python313\python.exe" goto missing
-"%LocalAppData%\Programs\Python\Python313\python.exe" -c "%CHECK%" >nul 2>&1 || goto missing
-"%LocalAppData%\Programs\Python\Python313\python.exe" -m venv .venv || goto failed
-goto verify
+echo [1/4] Проверка Python 3.13...
+set "PY=%LocalAppData%\Programs\Python\Python313\python.exe"
+if exist "%PY%" "%PY%" -c "%CHECK%" >nul 2>&1 && goto create
+py -3.13 -c "%CHECK%" >nul 2>&1 && goto launcher
+python -c "%CHECK%" >nul 2>&1 && goto system
+if exist "%PY%" goto missing
+
+echo Для программы нужен Python 3.13 x64 с поддержкой Tcl/Tk.
+where winget >nul 2>&1 || goto manual
+choice /C 12 /M "Установить Python 3.13 через WinGet для текущего пользователя? 1 - да, 2 - нет"
+if not "%errorlevel%"=="1" goto failed
+winget install --id Python.Python.3.13 -e --source winget --scope user --architecture x64 || goto manual
+"%PY%" -c "%CHECK%" || goto missing
 
 :create
-%PY% -m venv .venv || goto failed
+"%PY%" -m venv .venv || goto failed
+goto verify
+
+:launcher
+py -3.13 -m venv .venv || goto failed
+goto verify
+
+:system
+python -m venv .venv || goto failed
 
 :verify
 "%VENV_PY%" -c "%CHECK%" >nul 2>&1 || goto broken
@@ -35,21 +49,24 @@ echo [3/4] Проверка библиотек...
 echo.
 echo [4/4] Установка данных и моделей...
 "%VENV_PY%" -B modules\install_data.py || goto failed
-echo Установка завершена. Команда запуска из папки программы
-echo .\.venv\Scripts\python.exe main.py
+echo Установка завершена. Для запуска откройте «Запуск.cmd».
 popd
 pause
 exit /b 0
 
+:manual
+echo Автоматическая установка через WinGet недоступна.
+echo Установите Python 3.13 x64 с Tcl/Tk с https://www.python.org/downloads/windows/ и повторите запуск.
+goto failed
 :missing
-echo Установите Python 3.13 для Windows x64 с Tcl/Tk и добавьте Python в PATH.
+echo Проверьте Python 3.13 x64. В установщике Python выберите Modify и включите Tcl/Tk и pip.
 goto failed
 :broken
 echo В папке .venv нет рабочего Python 3.13 x64 с Tkinter.
 echo Закройте программу, переименуйте папку .venv и повторите установку.
 goto failed
 :incomplete
-echo Поместите установщик в папку с requirements.txt и requirements-checks.txt.
+echo Извлеките весь ZIP-архив и откройте «Установка.cmd» из распакованной папки.
 :failed
 echo Установка не завершена. См. сообщение выше.
 popd
